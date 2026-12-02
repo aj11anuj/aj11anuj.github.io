@@ -1,28 +1,28 @@
 /* ===== CSS Custom Properties ===== */
 :root {
-  --bg-primary: #090e17;
-  --bg-secondary: #111622;
-  --bg-card: rgba(255, 255, 255, 0.02);
-  --bg-card-hover: #1a1e2b;
-  --text-primary: #ffffff;
-  --text-secondary: #8598b0;
-  --text-muted: #526682;
-  --accent: #fcba28;
-  --accent-hover: #fcd472;
-  --accent-dim: rgba(252, 186, 40, 0.1);
-  --accent-border: rgba(252, 186, 40, 0.25);
-  --warm: #c4956a;
-  --warm-dim: rgba(196, 149, 106, 0.10);
-  --green: #6a9e78;
-  --green-dim: rgba(106, 158, 120, 0.10);
-  --purple: #9383b5;
-  --purple-dim: rgba(147, 131, 181, 0.10);
-  --blue: #58a6ff;
-  --blue-dim: rgba(88, 166, 255, 0.10);
-  --border-color: rgba(255, 255, 255, 0.04);
-  --border-hover: rgba(255, 255, 255, 0.15);
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
-  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.25);
+  --bg-primary: #120d0c;
+  --bg-secondary: #1b1412;
+  --bg-card: rgba(255, 240, 230, 0.025);
+  --bg-card-hover: #241b18;
+  --text-primary: #fdf6f0;
+  --text-secondary: #bba9a0;
+  --text-muted: #85726a;
+  --accent: #f08078;
+  --accent-hover: #f7a59e;
+  --accent-dim: rgba(240, 128, 120, 0.12);
+  --accent-border: rgba(240, 128, 120, 0.28);
+  --warm: #e2b48a;
+  --warm-dim: rgba(226, 180, 138, 0.10);
+  --green: #7fa886;
+  --green-dim: rgba(127, 168, 134, 0.10);
+  --purple: #b88fa8;
+  --purple-dim: rgba(184, 143, 168, 0.10);
+  --blue: #7aa2c4;
+  --blue-dim: rgba(122, 162, 196, 0.10);
+  --border-color: rgba(255, 232, 218, 0.07);
+  --border-hover: rgba(240, 128, 120, 0.25);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3);
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
@@ -34,29 +34,29 @@
 }
 
 [data-theme="light"] {
-  --bg-primary: #f3f6f9;
+  --bg-primary: #fbf5ef;
   --bg-secondary: #ffffff;
-  --bg-card: rgba(0, 0, 0, 0.02);
-  --bg-card-hover: #f0f4f8;
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --text-muted: #94a3b8;
-  --accent: #eab308;
-  --accent-hover: #ca8a04;
-  --accent-dim: rgba(234, 179, 8, 0.1);
-  --accent-border: rgba(234, 179, 8, 0.25);
-  --warm: #a07848;
-  --warm-dim: rgba(160, 120, 72, 0.08);
+  --bg-card: rgba(42, 20, 13, 0.02);
+  --bg-card-hover: #f5ebe1;
+  --text-primary: #2a140d;
+  --text-secondary: #6b4f45;
+  --text-muted: #9e8277;
+  --accent: #d95d55;
+  --accent-hover: #b8423b;
+  --accent-dim: rgba(217, 93, 85, 0.1);
+  --accent-border: rgba(217, 93, 85, 0.25);
+  --warm: #b57c4c;
+  --warm-dim: rgba(181, 124, 76, 0.08);
   --green: #4a7a55;
   --green-dim: rgba(74, 122, 85, 0.08);
-  --purple: #7565a0;
-  --purple-dim: rgba(117, 101, 160, 0.08);
-  --blue: #0969da;
-  --blue-dim: rgba(9, 105, 218, 0.08);
-  --border-color: rgba(0, 0, 0, 0.06);
-  --border-hover: rgba(0, 0, 0, 0.12);
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
-  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
+  --purple: #8f5c78;
+  --purple-dim: rgba(143, 92, 120, 0.08);
+  --blue: #46739c;
+  --blue-dim: rgba(70, 115, 156, 0.08);
+  --border-color: rgba(42, 20, 13, 0.08);
+  --border-hover: rgba(217, 93, 85, 0.25);
+  --shadow-sm: 0 1px 2px rgba(42, 20, 13, 0.04);
+  --shadow-md: 0 4px 16px rgba(42, 20, 13, 0.06);
 }
 
 /* ===== Reset & Base ===== */
@@ -201,7 +201,7 @@ ul {
 }
 
 .navbar.navbar--scrolled {
-  background: rgba(16, 16, 20, 0.75);
+  background: rgba(18, 13, 12, 0.8);
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -1360,7 +1360,7 @@ main {
     top: 100%;
     left: 0;
     right: 0;
-    background: rgba(9, 14, 23, 0.95);
+    background: rgba(18, 13, 12, 0.96);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border-color);
