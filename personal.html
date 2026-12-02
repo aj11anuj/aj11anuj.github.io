@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal | Anuj Tiwari</title>
+  <meta name="description" content="Personal page of Anuj Tiwari.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oooh+Baby&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1.5">
+  <link rel="stylesheet" href="css/scale.css?v=2.5">
+  <style>
+    main>.container {
+      max-width: 1040px;
+    }
+
+    /* Content warning gate */
+    .content-warning {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      background: rgba(18, 13, 12, 0.25);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .content-warning[hidden] {
+      display: none;
+    }
+
+    .content-warning__box {
+      --cw-bg: #fed6bc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: min(400px, 100%);
+      padding: 1.1rem 1.1rem 1.4rem;
+      background: var(--cw-bg);
+      border-radius: 18px;
+      box-shadow: 0 18px 54px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Edges fade into the box background so the image has no visible border */
+    .content-warning__img {
+      display: block;
+      width: calc(100% + 1.8rem);
+      margin: -1rem -0.9rem -1.1rem;
+      height: auto;
+      max-height: calc(100vh - 170px);
+      object-fit: contain;
+      -webkit-mask-image:
+        linear-gradient(to right, transparent, #000 2.5%, #000 97.5%, transparent),
+        linear-gradient(to bottom, transparent, #000 1.8%, #000 98.2%, transparent);
+      -webkit-mask-composite: source-in;
+      mask-image:
+        linear-gradient(to right, transparent, #000 2.5%, #000 97.5%, transparent),
+        linear-gradient(to bottom, transparent, #000 1.8%, #000 98.2%, transparent);
+      mask-composite: intersect;
+    }
+
+    .content-warning__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      justify-content: center;
+      margin-top: 0.9rem;
+    }
+
+    .content-warning__btn {
+      padding: 0.6rem 1.2rem;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #8a1c1c;
+      background: transparent;
+      border: 2px solid #8a1c1c;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .content-warning__btn--primary {
+      color: #fff;
+      background: #b8232f;
+      border-color: #b8232f;
+    }
+
+    .personal-text p {
+      margin: 0 0 0.85rem;
+      line-height: 1.7;
+      color: var(--text-secondary);
+    }
+
+    .personal-text strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .personal-text h3 {
+      margin: 0 0 1rem;
+      font-size: 1.1rem;
+      line-height: 1.45;
+      color: var(--text-primary);
+    }
+
+    .personal-text hr {
+      margin: 2rem 0;
+      border: 0;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .personal-text code {
+      padding: 0.1rem 0.4rem;
+      font-size: 0.9em;
+      color: var(--accent);
+      background: var(--accent-dim);
+      border-radius: 4px;
+    }
+
+    body.warning-open {
+      overflow: hidden;
+    }
+  </style>
+</head>
+
+<body class="warning-open">
+
+  <div class="content-warning" id="content-warning" role="dialog" aria-modal="true" aria-label="Content warning">
+    <div class="content-warning__box">
+      <img class="content-warning__img" src="assets/content-warning.webp"
+        alt="Content Warning. Not everything on this website is strictly professional. This page offers a more personal glimpse into who I am beyond my professional life. Some of its content may be informal, unconventional, or deeply personal. If you're here solely for my professional side, this may not be the page you're looking for.">
+      <div class="content-warning__actions">
+        <button type="button" class="content-warning__btn" id="warning-leave">Take me back</button>
+        <button type="button" class="content-warning__btn content-warning__btn--primary" id="warning-continue">I
+          understand, continue</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+
+      <a href="index.html" class="navbar__brand">Anù</a>
+
+      <div class="navbar__links" id="nav-links">
+        <a href="index.html" class="navbar__link ">Home</a>
+        <a href="research.html" class="navbar__link">Research</a>
+        <a href="development.html" class="navbar__link">Development</a>
+        <!--
+        <a href="blog.html" class="navbar__link">Blog</a>
+        -->
+        <a href="personal.html" class="navbar__link navbar__link--active">Personal</a>
+      </div>
+
+      <div class="navbar__actions">
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+      <div class="page-header reveal">
+        <h1 class="page-header__title">Personal</h1>
+        <p class="page-header__desc">Not everything about me fits into a professional profile and this page is dedicated
+          to that.</p>
+      </div>
+
+      <section class="section" id="beyond-research">
+        <div class="section__header reveal">
+          <h2 class="section__title">A few things about my identity</h2>
+          <div class="section__divider"></div>
+        </div>
+
+        <div class="personal-text reveal">
+          <p><strong>Full legal name:</strong> Anuj Tiwari</p>
+
+          <p><strong>Preferred name:</strong> Anù (Why? Because it's gender neutral and it's what I'm more comfortable
+            with.)</p>
+
+          <p><strong>Username / Handle:</strong> <code>@aj11anuj</code> (You'll find me using this handle across the
+            internet.)</p>
+
+          <p><strong>Pronouns:</strong> No need to stress about it, just call me by my name.
+          </p>
+
+          <hr>
+
+          <h3>Q. Why do I use a feminine profile picture and my preferred name, even on professional platforms, instead
+            of
+            my full legal name? Doesn't that look unprofessional?</h3>
+
+          <p><strong>Short answer:</strong> Because 🏳️‍⚧️🏳️‍🌈</p>
+
+          <p><strong>Long answer:</strong></p>
+
+          <p>Being able to express my authentic self makes me happier and more comfortable, whether I'm in a personal or
+            professional space. When it comes to my work, I take professionalism, responsibilities, and commitments
+            seriously. However, if
+            your definition of professionalism involves adhering to a rigid set of expectations about how someone should
+            look, identify, or present themselves to be considered an ideal professional, then I might not fit into
+            those boxes.</p>
+
+          <p>I'm currently in the process of gender transitioning. I don't want to be addressed by my previous,
+            masculine gendered name, nor do I want people to associate me with an older version of my appearance or
+            assume that I still look the way I used to. Gender transition is a process, and there can be periods when
+            the appearance doesn't quite align with how I identify or wish to present myself, I don't want to make
+            media of this phase publicly accessible. My name,
+            profile picture, and online presentation are intentional. They represent how I see myself and how
+            I'd like others to see and address me.</p>
+
+          <hr>
+
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__socials">
+
+          <a href="https://x.com/aj11anuj" target="_blank" class="footer__social-link" aria-label="X / Twitter"
+            title="X / Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a>
+
+          <a href="https://github.com/aj11anuj" target="_blank" class="footer__social-link" aria-label="GitHub"
+            title="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+            </svg>
+          </a>
+
+          <a href="https://scholar.google.com/citations?user=Ax857YMAAAAJ&hl=en" target="_blank"
+            class="footer__social-link" aria-label="Google Scholar" title="Google Scholar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z" />
+            </svg>
+          </a>
+
+        </div>
+
+        <p class="footer__text">Best way to reach me is <a href="mailto:anu.hash041@passfwd.com">via email</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      var gate = document.getElementById('content-warning');
+      document.getElementById('warning-continue').addEventListener('click', function () {
+        gate.hidden = true;
+        document.body.classList.remove('warning-open');
+      });
+      document.getElementById('warning-leave').addEventListener('click', function () {
+        window.location.href = 'index.html';
+      });
+    })();
+  </script>
+</body>
+
+</html>

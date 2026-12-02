@@ -231,10 +231,9 @@ ul {
   margin-right: auto;
   font-family: 'Oooh Baby', cursive;
   font-size: 2rem;
-  color: var(--text-primary);
+  color: var(--accent);
   text-decoration: none;
   font-weight: 400;
-  transition: color var(--transition-fast);
 }
 
 .navbar__brand:hover {
